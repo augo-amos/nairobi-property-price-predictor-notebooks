@@ -1,0 +1,9 @@
+,0
+model_type,Random Forest
+feature_set,All Features
+features,"['bedrooms', 'bathrooms', 'size_sqm', 'location_encoded', 'property_type_encoded']"
+mae,40333571.91042426
+rmse,60477976.9237126
+r2,-0.1256214410544989
+n_samples,115
+training_date,2026-02-25 01:47:59
